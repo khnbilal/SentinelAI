@@ -1,4 +1,7 @@
 # SentinelAI
+
+<img width="1099" height="708" alt="Screenshot 2026-12-05 at 3 18 14 PM" src="https://github.com/user-attachments/assets/9998bfa8-957b-4d19-8476-735f48f78f41" />
+
 ### AI-Assisted Incident Detection, Correlation and Root Cause Analysis
 
 SentinelAI is an AI-assisted reliability engineering system designed to detect abnormal application behaviour, correlate operational signals, and accelerate incident investigation.
